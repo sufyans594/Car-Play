@@ -1,6 +1,6 @@
-# Drive 1.4.1 for Android head units
+# Drive 1.5.1 for Android head units
 
-**[Download Drive.apk](https://github.com/sufyans594/Car-Play/raw/refs/heads/main/Drive.apk)** · 9.9 MiB · Android 6.0 or later
+**[Download Drive.apk](https://github.com/sufyans594/Car-Play/raw/refs/heads/main/Drive.apk)** · 14.9 MiB · Android 6.0 or later
 
 ## Install or update
 
@@ -12,4 +12,10 @@
 
 You can tap **Next** on the Permissions screen to try Drive before granting access. To use Drive as your launcher later, open **Drive → Settings → Make Drive the home screen**, select **Drive** and choose **Always**.
 
-After updating, look for **Screensaver** below **Apps** in the left sidebar. Tap it to start your saved clock or choose your first design. Press and hold it to change the design or timer.
+## After installation
+
+**Set your car** under **Settings → Owner and car → Library**. Choose a model and tap **Use this car**. The airline greeting matches the selected car automatically. For an imported photo, start the car title with its make or choose a brand manually in **Welcome sound**.
+
+Drive 1.5.1 sets built-in chimes and voice greetings to **Airline greeting → Match car** with background music. Silent mode, Android speech and custom recordings stay selected. For the continuous music mix, leave the greeting name blank. Tap **Play** to check the sound.
+
+Tap the music artwork and use the top-right theme button to switch between Waves, Bars and Album Art. Tap **Screensaver** below **Apps** to start your saved clock or hold the button to change it.
