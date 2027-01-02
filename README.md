@@ -1,6 +1,6 @@
-# Drive 1.7.5 for Android head units
+# Drive 1.7.7 for Android head units
 
-**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.5)** · 15.8 MiB · Android 6.0 or later
+**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.7)** · 15.8 MiB · Android 6.0 or later
 
 **Already using Drive?** Install this APK over your current version to keep your settings, photos and service history. Do not uninstall Drive or clear its data. If Android reports a signature mismatch, stop and check the installed version.
 
@@ -14,13 +14,15 @@
 
 You can tap **Next** on the Permissions screen to try Drive before granting access. To use Drive as your launcher later, open **Drive → Settings → Make Drive the home screen**, select **Drive** and choose **Always**.
 
-## Play music inside Drive
+## Use the pure black wallpaper
 
-1. Hold **Music** on the dashboard or tap **Change app** in Drive’s player. You can also open **Settings → Music → Music app**.
-2. Select your preferred music source. Drive remembers your choice. Choose **Automatic** to follow the active Android player.
-3. Tap **Play** on the dashboard. Tap **Music** to open Drive’s full player. Both screens keep you in Drive and show the song title, artist, cover and progress when your source shares them.
+Tap the driving mode above the car, or open **Settings → Display → Dashboard**. In the wallpaper row, choose **Pure black** and tap **Done**. The background stays black in day and night modes, with the car and controls still visible. This option works in Comfort, Sport, Eco and My Drive. Your existing wallpaper stays selected until you change it.
 
-Compatible players can start in the background. If the song details are missing, tap **Music → Song info** while parked. If **Allow access** appears, use it to enable notification access for Drive. Some players require you to start a song in their app once. Players that do not share playback controls or track information with Android may have limited support.
+## Automatic music detection
+
+Tap **Music** or the artwork to open Drive’s built-in player. Drive follows the active Android player automatically. Updating clears the old manual music selection.
+
+If song details are missing, tap **Music → Song info** while parked. If **Allow access** appears, use it to enable notification access for Drive. Start a song in your player if needed. The title, artist, cover, progress and controls depend on what the player shares with Android.
 
 Tap the music artwork and use the top-right theme button to switch between Waves, Bars, Album Art and Carousel. The covers shown in Carousel depend on what your music player shares.
 
@@ -29,7 +31,7 @@ Tap the music artwork and use the top-right theme button to switch between Waves
 Tap the mode name above the car, or go to **Settings → Display → Dashboard**. Choose **Comfort**, **Sport**, **Eco** or **My Drive**.
 
 1. Select **My Drive** and tap up to four readings in the order you want. Tap a reading again to remove it. Choose **Hide row** for a larger view of your car. Tap **Save**.
-2. Choose **No wallpaper**, a built-in scene or **Add photo**. Your wallpaper is separate from your car image. Hold **My photo** to replace it.
+2. Choose **No wallpaper**, **Pure black**, a built-in scene or **Add photo**. Your wallpaper is separate from your car image. Hold **My photo** to replace it.
 3. Tap **Done**. To change the readings later, hold one above the car or select **Edit My Drive**. The wallpaper and lower tiles you choose in My Drive stay separate from the other modes.
 
 **Automatic** uses GPS to switch between day and night at sunrise and sunset. Without a location fix, it uses 6 AM to 6 PM for daytime. Choose **Night** to dim Drive manually.
@@ -62,4 +64,4 @@ Open **Care → Set reminder**. Enter the last oil change date, odometer reading
 
 ## Verify the download
 
-Drive 1.7.5 SHA-256 `c382106c8a460367cfb112ed419925d1416d7d51fce8a8bc46fdc24fab084c87`
+Drive 1.7.7 SHA-256 `6c19aa6c74e958f07e47e85f92c6fb1b3c7e059b51c8b544fb17f10e7b96ffcf`
