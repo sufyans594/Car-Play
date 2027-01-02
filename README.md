@@ -1,6 +1,6 @@
-# Drive 1.7.3 for Android head units
+# Drive 1.7.4 for Android head units
 
-**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.3)** · 15.8 MiB · Android 6.0 or later
+**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.4)** · 15.8 MiB · Android 6.0 or later
 
 **Already using Drive?** Install this APK over your current version to keep your settings, photos and service history. Do not uninstall Drive or clear its data. If Android reports a signature mismatch, stop and check the installed version.
 
@@ -14,13 +14,15 @@
 
 You can tap **Next** on the Permissions screen to try Drive before granting access. To use Drive as your launcher later, open **Drive → Settings → Make Drive the home screen**, select **Drive** and choose **Always**.
 
-## Play music inside Drive
+## Open BT Music from Drive
 
-1. Hold **Music** on the dashboard or tap **Change app** in Drive’s player. You can also open **Settings → Music → Music app**.
-2. Select your preferred music source. Drive remembers your choice. Choose **Automatic** to follow the active Android player.
-3. Tap **Play** on the dashboard. Tap **Music** to open Drive’s full player. Both screens keep you in Drive and show the song title, artist, cover and progress when your source shares them.
+Tap **Music** on the dashboard to open the head unit’s music app. Drive keeps your previous selection when you update.
 
-Compatible players can start in the background. If the song details are missing, tap **Music → Song info** while parked. If **Allow access** appears, use it to enable notification access for Drive. Some players require you to start a song in their app once. Players that do not share playback controls or track information with Android may have limited support.
+- To set the player, hold **Music**, then choose **BT Music** or **Bluetooth Music** from the installed apps. You can also use **Settings → Music → Music app**.
+- **Automatic** looks for the configured or detected Bluetooth player first. If it opens the wrong app, hold **Music** and select your preferred player.
+- Tap the album artwork to use Drive’s built-in music screen. **Music App** opens the external player from there.
+
+Opening the player requires no notification access. Song details and controls inside Drive depend on what the player shares with Android. If those controls are unavailable, use the buttons in BT Music.
 
 Tap the music artwork and use the top-right theme button to switch between Waves, Bars, Album Art and Carousel. The covers shown in Carousel depend on what your music player shares.
 
@@ -62,4 +64,4 @@ Open **Care → Set reminder**. Enter the last oil change date, odometer reading
 
 ## Verify the download
 
-Drive 1.7.3 SHA-256 `516e6f9f0e9be3aefdb52ecf2f9fd78ca3aa9e8dc10f79ed5344f85ed3a8e2bc`
+Drive 1.7.4 SHA-256 `acc5051213ab99c38626966b29c282aa15ca585bda552627d40af303870a26b5`
