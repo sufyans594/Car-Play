@@ -1,6 +1,6 @@
-# Drive 1.7.2 for Android head units
+# Drive 1.7.3 for Android head units
 
-**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.2)** · 15.8 MiB · Android 6.0 or later
+**[Download Drive.apk](https://raw.githubusercontent.com/sufyans594/Car-Play/main/Drive.apk?v=1.7.3)** · 15.8 MiB · Android 6.0 or later
 
 **Already using Drive?** Install this APK over your current version to keep your settings, photos and service history. Do not uninstall Drive or clear its data. If Android reports a signature mismatch, stop and check the installed version.
 
@@ -14,14 +14,13 @@
 
 You can tap **Next** on the Permissions screen to try Drive before granting access. To use Drive as your launcher later, open **Drive → Settings → Make Drive the home screen**, select **Drive** and choose **Always**.
 
-## Choose your music app
+## Play music inside Drive
 
-Hold **Music** on the dashboard, tap **Change app** on the full music screen, or open **Settings → Music → Music app**.
+1. Hold **Music** on the dashboard or tap **Change app** in Drive’s player. You can also open **Settings → Music → Music app**.
+2. Select your preferred music source. Drive remembers your choice. Choose **Automatic** to follow the active Android player.
+3. Tap **Play** on the dashboard. Tap **Music** to open Drive’s full player. Both screens keep you in Drive and show the song title, artist, cover and progress when your source shares them.
 
-- Choose **Automatic** to follow the active Android player.
-- Select an installed app to use it every time. Tap **Music** on the dashboard to open it. You can switch back to **Automatic** at any time.
-
-For song details and playback controls, allow Drive notification access. If the selected app does not share playback controls with Android, Drive opens it so you can use its own controls.
+Compatible players can start in the background. If the song details are missing, tap **Music → Song info** while parked. If **Allow access** appears, use it to enable notification access for Drive. Some players require you to start a song in their app once. Players that do not share playback controls or track information with Android may have limited support.
 
 Tap the music artwork and use the top-right theme button to switch between Waves, Bars, Album Art and Carousel. The covers shown in Carousel depend on what your music player shares.
 
@@ -63,4 +62,4 @@ Open **Care → Set reminder**. Enter the last oil change date, odometer reading
 
 ## Verify the download
 
-Drive 1.7.2 SHA-256 `66f86c63ac495913c4d7918ecbf85f152aa1e8d9b593743f74b1bd1f749cddd8`
+Drive 1.7.3 SHA-256 `516e6f9f0e9be3aefdb52ecf2f9fd78ca3aa9e8dc10f79ed5344f85ed3a8e2bc`
